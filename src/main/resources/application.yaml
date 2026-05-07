@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: bsq
+
+server:
+  port: 9140
+  servlet:
+    context-path: /auth
+
+
+jwt:
+  secret: ff8e81fca38219b12ab9ef1ead387ee0f364c086fd8f2bebdf864acbf53d93c4
+  expiration: 900000 # <-- 15 menit
+
+header-preset:
+  client-key: 0676f25f-daa1-4ed6-8fff-9c7c30d0dda9
